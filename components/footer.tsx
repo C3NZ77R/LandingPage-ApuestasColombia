@@ -16,8 +16,8 @@ export function Footer() {
             className="rounded-full"
           />
           <span
-            className="text-sm font-black uppercase tracking-wider text-foreground"
-            style={{ fontFamily: "'Gobold High Italic', sans-serif" }}
+            className="text-sm font-black italic uppercase tracking-wider text-foreground"
+            style={{ fontFamily: "'Gobold High Italic', sans-serif", fontStyle: "italic" }}
           >
             Apuestas Colombia
           </span>

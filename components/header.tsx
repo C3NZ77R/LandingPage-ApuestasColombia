@@ -50,7 +50,7 @@ export function Header() {
 
         {/* Logo - right side */}
         <a href="#" className="flex items-center gap-3" aria-label="Apuestas Colombia inicio">
-          <span className="text-lg font-black uppercase tracking-wider text-foreground" style={{ fontFamily: "'Gobold High Italic', sans-serif" }}>
+          <span className="text-lg font-black italic uppercase tracking-wider text-foreground" style={{ fontFamily: "'Gobold High Italic', sans-serif", fontStyle: "italic" }}>
             Apuestas Colombia
           </span>
           <Image
