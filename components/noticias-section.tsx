@@ -71,7 +71,7 @@ export function NoticiasSection() {
           </p>
           <h2
             className="text-4xl font-black uppercase tracking-tight text-foreground md:text-6xl"
-            style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+            style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
           >
             Noticias Deportivas
           </h2>

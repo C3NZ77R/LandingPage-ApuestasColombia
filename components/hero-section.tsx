@@ -41,7 +41,7 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.15 }}
           className="mb-6 text-5xl leading-tight font-black uppercase tracking-tight md:text-7xl lg:text-8xl"
-          style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+          style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
         >
           <span className="bg-gradient-to-r from-neon-yellow via-neon-blue to-neon-red bg-clip-text text-transparent">
             No Somos Azar
@@ -99,7 +99,7 @@ export function HeroSection() {
             { value: "5K+", label: "Analisis" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
-              <p className="text-2xl font-black text-neon-yellow md:text-4xl" style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}>{stat.value}</p>
+              <p className="text-2xl font-black text-neon-yellow md:text-4xl" style={{ fontFamily: "'Gobold Extra1', sans-serif" }}>{stat.value}</p>
               <p className="mt-1 text-xs uppercase tracking-widest text-muted-foreground md:text-sm">{stat.label}</p>
             </div>
           ))}

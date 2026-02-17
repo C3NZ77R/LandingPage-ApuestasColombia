@@ -17,7 +17,7 @@ export function Footer() {
           />
           <span
             className="text-sm font-black uppercase tracking-wider text-foreground"
-            style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+            style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
           >
             Apuestas Colombia
           </span>

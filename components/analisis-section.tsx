@@ -95,7 +95,7 @@ export function AnalisisSection() {
           </p>
           <h2
             className="mb-4 text-4xl font-black uppercase tracking-tight text-foreground md:text-6xl"
-            style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+            style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
           >
             Analisis Deportivos
           </h2>
@@ -139,7 +139,7 @@ export function AnalisisSection() {
                   {/* Title */}
                   <h3
                     className="mb-2 text-xl font-black uppercase text-foreground"
-                    style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+                    style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
                   >
                     {a.title}
                   </h3>

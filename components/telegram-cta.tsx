@@ -52,7 +52,7 @@ export function TelegramCta() {
 
             <h2
               className="mb-4 text-4xl font-black uppercase tracking-tight text-foreground md:text-5xl"
-              style={{ fontFamily: "Impact, 'Arial Black', sans-serif" }}
+              style={{ fontFamily: "'Gobold Extra1', sans-serif" }}
             >
               Unete a Nuestro{" "}
               <span className="text-neon-blue">Telegram</span>
